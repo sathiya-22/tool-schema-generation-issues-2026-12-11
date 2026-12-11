@@ -1,0 +1,24 @@
+{
+  "name": "schemasafe",
+  "version": "1.0.0",
+  "description": "Robust tool schema validator and enrichment engine for agentic AI",
+  "main": "dist/index.js",
+  "bin": {
+    "schemasafe": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test dist/**/*.test.js",
+    "start": "tsc && node dist/cli.js",
+    "audit": "tsc && node dist/cli.js audit",
+    "semantic-audit": "tsc && node dist/cli.js semantic-audit"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

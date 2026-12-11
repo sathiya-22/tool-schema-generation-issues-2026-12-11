@@ -1,0 +1,41 @@
+[
+  {
+    "name": "execute_sql_query",
+    "description": "Executes SQL query against database.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string"
+        },
+        "timeout_seconds": {
+          "type": "integer"
+        },
+        "options": {
+          "type": "object",
+          "properties": {
+            "read_only": {
+              "type": "boolean"
+            }
+          }
+        }
+      },
+      "required": ["query"]
+    }
+  },
+  {
+    "name": "send_notification",
+    "description": "",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "recipient_id": {
+          "type": "string"
+        },
+        "payload": {
+          "type": "object"
+        }
+      }
+    }
+  }
+]
